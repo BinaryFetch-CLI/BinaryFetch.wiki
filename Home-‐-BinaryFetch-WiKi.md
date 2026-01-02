@@ -1,2 +1,2 @@
 Welcome to the BinaryFetch wiki!
-![Alt text](123456.png)
+![alt](https://github.com/InterCentury/BinaryFetch/raw/main/123456.png)
