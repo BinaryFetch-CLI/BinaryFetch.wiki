@@ -77,6 +77,46 @@ if (!userConfigExists) {
 }
 ```
 
+#### 1. **Cofig switcher for better developer exprience**
+```cpp
+/*
+By default, BinaryFetch loads its configuration from the BinaryFetch system folder.
+For developers, repeatedly navigating to this location during testing can quickly become a nightmare.
+
+To solve this, I added an option that lets developers choose where the config is loaded from.
+Now, you can switch between a direct method (loading the config locally) and the standard method (loading from the system folder).
+
+For development and continuous testing, the direct method is far more convenient and efficient.
+*/
+// ================= CONFIG LOAD SWITCH =================
+// true  = load Default_BinaryFetch_Config.json
+// false = load user config from AppData
+    bool LOAD_DEFAULT_CONFIG = true;
+// ======================================================
+
+
+    // 2. Load Config (user OR default based on flag)
+    json config;
+    bool config_loaded = false;
+
+    std::string configPath = LOAD_DEFAULT_CONFIG
+        ? "Default_BinaryFetch_Config.json"
+        : userConfigPath;
+
+    std::ifstream config_file(configPath);
+    if (config_file.is_open()) {
+        try {
+            config = json::parse(config_file);
+            config_loaded = true;
+        }
+        catch (const std::exception&) {
+            // silently fail, fallback behavior handled elsewhere
+        }
+        config_file.close();
+    }
+```
+
+---
 ## Core Components
 
 ### Main Orchestrator (`main.cpp`)
