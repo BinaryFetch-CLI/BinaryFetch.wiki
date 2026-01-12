@@ -1,5 +1,23 @@
 # BinaryFetch - Complete Module Documentation
 
+### Dummy Network Data (DX)
+---
+// toggle dummy ip  and direct load from config for better DX testing
+bool dummy_compact_network = true;
+bool dummy_detailed_network = true;
+bool LOAD_DEFAULT_CONFIG = true;
+---
+
+BinaryFetch supports loading **dummy network data** for development and testing.
+
+This is useful when:
+- testing network output without exposing real IPs
+- taking screenshots or demos
+- working in CI or offline environments
+
+You can toggle dummy or real network data via the config flags.
+
+
 ## 📋 **Core System Info Classes**
 
 ---
