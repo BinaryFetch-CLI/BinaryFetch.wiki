@@ -2,25 +2,8 @@
 
 BinaryFetch is configured with a single file. This page explains every part of it: where it lives, how it is read, and what each section and key does.
 
-**On this page**
 
-- [[The config file](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#the-config-file)](#the-config-file)
-- [[Syntax rules](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#syntax-rules)](#syntax-rules)
-- [[Top-level layout](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#top-level-layout)](#top-level-layout)
-- [[section_order](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#section_order)](#section_order)
-- [[colors](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#colors)](#colors)
-- [[ascii_color_prefixes](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#ascii_color_prefixes)](#ascii_color_prefixes)
-- [[emoji](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#emoji)](#emoji)
-- [[art](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#art)](#art)
-- [[How sections are built](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#how-sections-are-built)](#how-sections-are-built)
-- [[header_settings](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#header_settings)](#header_settings)
-- [[Compact sections](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#compact-sections)](#compact-sections)
-- [[Detailed sections](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#detailed-sections)](#detailed-sections)
-- [[Usage bars (visualizer)](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#usage-bars-visualizer)](#usage-bars-visualizer)
-- [[Common recipes](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#common-recipes)](#common-recipes)
-- [[Troubleshooting](https://claude.ai/chat/70511169-f2c1-4551-8f37-90d2e4a43668#troubleshooting)](#troubleshooting)
 
----
 
 ## The config file
 
