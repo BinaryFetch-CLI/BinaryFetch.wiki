@@ -1,4 +1,5 @@
 ## Images, GIFs, Videos and ASCII Art in Windows Terminal
+<img width="529" height="332" alt="Recording 2026-10-03 120325" src="https://github.com/user-attachments/assets/83f089ca-51f6-4542-bf1f-824c5d8a081a" />
 
 BinaryFetch **v1.8 and later** officially supports **images, GIFs, videos and ASCII art** in Windows Terminal, and it is easy to customize.
 
